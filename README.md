@@ -22,8 +22,9 @@
 Sou estudante de Engenharia de Software na Universidade Federal do Pampa (UNIPAMPA) e meu foco é o desenvolvimento back-end com Java e Spring Boot.
 
 - Construí e coloquei em produção o **Kanban Fullstack**, com API em Spring Boot, PostgreSQL, autenticação JWT + 2FA, chat e board em tempo real via WebSocket e deploy com Docker.
-- Como bolsista na UNIPAMPA, trabalho com **automação de testes**: testes unitários de um back-end Node.js/TypeScript com Vitest e testes E2E com Java + Cucumber.
-- Alem do desenvolvimento de features no âmbito fullstack node com typescript, react com typescript.
+- Como bolsista na UNIPAMPA, trabalho com **automação de testes**: testes unitários de um back-end Node.js/TypeScript com Vitest e testes E2E com Java + Cucumber. Também desenvolvo funcionalidades fullstack com Node.js, TypeScript e React.
+- Busco minha primeira oportunidade como **desenvolvedor back-end júnior**.
+
 ## Tecnologias
 
 **Back-end**
@@ -55,13 +56,22 @@ Sou estudante de Engenharia de Software na Universidade Federal do Pampa (UNIPAM
 
 Outros estudos e projetos estão nos [meus repositórios](https://github.com/deividbeise-blip?tab=repositories).
 
-## GitHub Stats
+<!--
+  Cards de estatísticas desativados: a instância pública do github-readme-stats não está carregando.
+  Para reativar, hospede sua própria instância na Vercel e troque SEU-APP pela URL dela:
 
 <p align="center">
-  <img height="170em" src="https://github-readme-stats.vercel.app/api?username=deividbeise-blip&show_icons=true&theme=dark" />
-  <img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=deividbeise-blip&layout=compact&theme=dark" />
+  <img height="170em" src="https://SEU-APP.vercel.app/api?username=deividbeise-blip&show_icons=true&theme=dark&count_private=true" />
+  <img height="170em" src="https://SEU-APP.vercel.app/api/top-langs/?username=deividbeise-blip&layout=compact&theme=dark" />
 </p>
+-->
+
+## Contribuições
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/deividbeise-blip/deividbeise-blip/output/github-contribution-grid-snake.svg" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/deividbeise-blip/deividbeise-blip/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/deividbeise-blip/deividbeise-blip/output/github-contribution-grid-snake.svg" />
+    <img alt="Cobrinha de contribuições" src="https://raw.githubusercontent.com/deividbeise-blip/deividbeise-blip/output/github-contribution-grid-snake.svg" />
+  </picture>
 </p>
